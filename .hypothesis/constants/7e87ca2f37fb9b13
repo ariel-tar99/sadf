@@ -1,0 +1,4 @@
+# file: /Users/arielt/projects/sadf/Polymarket-Copy-Trader/src/main.py
+# hypothesis_version: 6.151.9
+
+[2.0, 3600, '%H:%M:%S', '-10m-', '-1m-', '-5m-', 'Force shutdown.', 'Shutdown complete.', '__main__', '_meta', 'action', 'asset', 'base_trade_size', 'bitcoin-above-', 'bitcoin-below-', 'bitcoin-up-or-down-', 'btc-updown-', 'close_losers', 'conditionId', 'config.json', 'consensus', 'consensus_ratio', 'conviction_buy', 'losing_side', 'micro_confirmed', 'outcome', 'per_trader_budget', 'r', 'rate_limit', 'ratio', 'side', 'size', 'slug', 'source_wallet', 'title', 'total_budget', 'type', 'wallets_to_track', 'will-bitcoin-']

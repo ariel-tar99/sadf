@@ -1,0 +1,4 @@
+# file: /Users/arielt/projects/sadf/Polymarket-Copy-Trader/src/consensus.py
+# hypothesis_version: 6.151.9
+
+[0.75, 0.8, 2.0, 240, 3600, '-(\\d+)m-\\d+$', '-(\\d{10,})$', '-et', 'BUY', 'SELL', 'action', 'base_trade_size', 'bitcoin-up-or-down-', 'close_losers', 'consensus_threshold', 'conviction_buy', 'losing_side', 'micro_confirmed', 'ratio', 'side', 'size', 'slug', 'type']

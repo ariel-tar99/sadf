@@ -1,0 +1,4 @@
+# file: /Users/arielt/projects/sadf/Polymarket-Copy-Trader/src/trading.py
+# hypothesis_version: 6.151.9
+
+[0.0, 0.5, 137, 'Connected (pmxt).', '_meta', 'asset', 'conditionId', 'mid', 'price', 'size', 'slug', 'trading_enabled', 'type', 'unknown', 'user']

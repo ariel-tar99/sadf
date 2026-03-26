@@ -1,0 +1,4 @@
+# file: /Users/arielt/projects/sadf/Polymarket-Copy-Trader/src/executor.py
+# hypothesis_version: 6.151.9
+
+[1.0, 'COMPLETED', 'EXECUTING', 'FAILED', 'PENDING', '_meta', 'asset', 'max_retries', 'max_workers', 'retry_backoff_base', 'source_wallet', 'unknown']
